@@ -61,6 +61,10 @@ class ZenohCppConan(ConanFile):
             add_cmake_option(option, value)
 
         tc.cache_variables["CPP_STANDARD"] = str(self.settings.compiler.cppstd)
+        if self.settings.os == "Android":
+            tc.cache_variables["ZENOHCXX_ENABLE_TESTS"] = False
+            tc.cache_variables["ZENOHCXX_ENABLE_EXAMPLES"] = False
+            tc.cache_variables["ZENOHCXX_EXAMPLES_PROTOBUF"] = False
 
         tc.generate()
 
