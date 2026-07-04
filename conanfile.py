@@ -12,7 +12,7 @@ import os
 class ZenohCppConan(ConanFile):
 
     name = "zenoh-cpp"
-    _version = "1.3.4"
+    _version = "1.9.0"
     revision = ""
     version = _version+revision
 
